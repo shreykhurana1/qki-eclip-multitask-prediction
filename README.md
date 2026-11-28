@@ -1,4 +1,4 @@
-# QKI Binding and eCLIP Enrichment Prediction
+# Multi-task Prediction of QKI Binding and eCLIP Peak Enrichment from RNA Sequence
 
 **Shrey Khurana**  
 **Machine Learning for Functional Genomics Final Project**
